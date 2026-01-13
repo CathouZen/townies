@@ -17,7 +17,7 @@ int main() {
   bool keep_running = true;
 
   while (keep_running) {
-    cout << "What do you want to do? (say help if you need help)\n";
+    cout << "What do you want to do? (say help!)\n";
     string command;
     cin >> command;
     keep_running = process_command(command);
